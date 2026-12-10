@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+ai_tools.db
+.venv/
+venv/
+.streamlit/
